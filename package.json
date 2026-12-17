@@ -12,7 +12,7 @@
     "@whiskeysockets/baileys": "^7.2.3",
     "api-dylux": "^1.8.5",
     "axios": "^1.22.0",
-    "browser-id3-writer": "^6.2.0",
+    "browser-id3-writer": "^6.4.0",
     "cheerio": "^1.0.0",
     "express": "latest",
     "ffmpeg": "^0.0.4",
